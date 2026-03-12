@@ -1,6 +1,7 @@
 {
 	"name": "utilitte/qa",
 	"description": "Utilitte quality assurance",
+	"type": "phpcodesniffer-standard",
 	"require": {
 		"php": ">= 7.3",
 		"slevomat/coding-standard": "~6.3.2",
